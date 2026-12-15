@@ -46,7 +46,7 @@ Usage notes for the JSON-LD templates in `jsonld/`. Keep markup truthful: omit a
 - Use `BlogPosting` for evergreen guides, buying checklists, and how-tos; use `NewsArticle` only for time-sensitive news.
 - `image` must be a real article-relevant cover image (16:9, at least 1200px wide). Do not use the brand logo as the article image; the logo belongs only in `publisher.logo`.
 - `datePublished` and `dateModified` must be ISO 8601 with an explicit timezone (e.g. `2026-12-15T08:00:00-08:00`). A plain date without timezone is reported as an invalid date by the Rich Results Test.
-- Include `articleSection`, `keywords`, `wordCount`, and `articleBody`; these help answer engines and AI agents parse and cite the article.
+- Include `articleSection`, `keywords`, `wordCount`, and `articleBody`; these help answer engines and AI agents parse and cite the article. `wordCount` must be an integer count of the body words, not a sentence or a placeholder.
 - `author` and `publisher` should point to the same Organization entity via `@id` (e.g. `{{homepage}}#organization`) so the brand entity stays consistent across pages.
 - `articleBody` should be plain text taken from visible on-page content, not invented or duplicated promotional copy.
 
