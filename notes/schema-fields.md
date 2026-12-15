@@ -28,12 +28,14 @@ Usage notes for the JSON-LD templates in `jsonld/`. Keep markup truthful: omit a
 
 ## FAQPage
 
+- Google retired the FAQPage rich result for all sites on May 7, 2026; keep it only where accurate for non-SERP consumers (AI/answer engines). Do not add FAQ markup for Google rich-result benefit.
 - Each `Question` / `acceptedAnswer` pair must match visible on-page Q&A text.
 - Answers are factual and consistent with product facts and policies.
 - Do not add FAQ markup for questions that do not appear on the page.
 
 ## HowTo
 
+- Google retired the HowTo rich result in September 2023: the vocabulary remains but produces no SERP effect, and any AI-citation benefit is unconfirmed. Treat HowTo markup as a content-structuring reference only, never as a ranking lever.
 - Use HowTo only when the visible page is an ordered, step-by-step procedure (e.g. assembling a piece, layering bedding, organizing a closet). Buying guides, comparison dimensions, and "mistakes to avoid" are not HowTo procedures and should stay BlogPosting + FAQPage.
 - Each `HowToStep` matches a real visible step: a clear action, a name, and text present on the page; do not invent steps to fill the schema.
 - Omit `totalTime` and `tool` when the task does not actually take a measurable time or need a named tool; do not estimate durations.
