@@ -15,6 +15,7 @@ Evidence discipline: content you could not read is **not** confirmed compliant. 
 - [ ] Facts are organized as definition → explanation → practical use; questions, lists, and tables carry facts an agent can quote directly.
 - [ ] Sentences are medium length and varied in structure; the topic sentence leads each paragraph.
 - [ ] A sector term is given a brief plain-language explanation on first use, without losing precision.
+- [ ] Keyword clusters are covered naturally: category term → use scenario → decision/concern terms, each backed by real facts; compare observable competitor signals for the same query without copying their copy.
 
 ## 3. Authoritative references (informational / guide content)
 
@@ -25,6 +26,8 @@ Evidence discipline: content you could not read is **not** confirmed compliant. 
 
 - [ ] Writing sounds expert but accessible; remove vague filler and promotional tone.
 - [ ] Industry terms appear in their standard form, balanced against plain explanation.
+- [ ] Sentence length and reading level are accessible; AI-drafted filler, repeated phrasing, and template-like padding are removed.
+- [ ] Thin or stale pages are reviewed: outdated facts, prices, and screenshots are refreshed; duplicated or low-value long-form content is pruned rather than left to compete.
 
 ## 5. What to avoid (GEO-negative)
 
