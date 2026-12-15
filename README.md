@@ -47,7 +47,7 @@ No. The toolkit supports on-page SEO and entity consistency; it does not replace
 
 ## About
 
-Gableby is a U.S. online home essentials store offering furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns. Store: https://gableby.com
+Gableby is a U.S.-focused online home essentials and décor store offering furniture, bedding, kitchen, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns across the United States. Store: https://gableby.com
 
 Questions: support@gableby.com
 
