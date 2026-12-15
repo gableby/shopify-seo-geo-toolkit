@@ -1,0 +1,45 @@
+# On-Page SEO Audit Checklist
+
+A repeatable checklist for Shopify store pages: home, collection, product, and article. Run it after large catalog, theme, or content changes.
+
+## 1. Page basics
+
+- [ ] Page title matches the page type and primary topic; under roughly 60 characters where possible.
+- [ ] Meta description summarizes the page clearly; under roughly 155 characters where possible.
+- [ ] URL slug is short, readable, and uses relevant words rather than random IDs.
+- [ ] One clear H1 per page; headings (H2/H3) follow a logical order.
+- [ ] Canonical tag points to the intended preferred URL.
+
+## 2. Product and collection pages
+
+- [ ] Product title describes the item without keyword stuffing or filler suffixes.
+- [ ] Description explains the product, dimensions, materials, and use case; no thin or duplicated copy.
+- [ ] Image alt text describes the product naturally, matching the on-page content.
+- [ ] Collection description explains the category and how shoppers should browse it.
+- [ ] Related products and collection cross-links point to genuinely relevant pages.
+
+## 3. Content and structure
+
+- [ ] Main heading reflects what the page actually covers.
+- [ ] Internal links use descriptive anchor text instead of "click here" or generic phrases.
+- [ ] No orphan pages that aren't reachable from navigation, collections, or articles.
+- [ ] Broken internal links and 404s are reviewed and fixed or redirected.
+- [ ] Images have reasonable file sizes and descriptive filenames where possible.
+
+## 4. Technical signals
+
+- [ ] Structured data (JSON-LD) matches the real page facts and validates without errors.
+- [ ] Mobile layout is readable; buttons, text, and images scale correctly.
+- [ ] Page loads reasonably; oversized media or render-blocking assets are reviewed.
+- [ ] Language and currency/locale match the intended storefront audience.
+
+## 5. Consistency check
+
+- [ ] Brand name, contact email, and store description are consistent across the store and public profiles.
+- [ ] Claims are supported by real product facts; no unverified performance or health promises.
+- [ ] No duplicated long-form content across the store, blog, or external profiles.
+
+## Review notes
+
+- Record the page type, issues found, and actions taken after each audit.
+- Re-check structured data and internal links after bulk imports or theme updates.
