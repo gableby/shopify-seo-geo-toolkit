@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "{{Page URL}}#article",
+  "headline": "{{Article title}}",
+  "description": "{{One-sentence article summary}}",
+  "url": "{{Page URL}}",
+  "mainEntityOfPage": "{{Page URL}}",
+  "image": {
+    "@type": "ImageObject",
+    "url": "{{Article cover image URL, 16:9, at least 1200px wide}}",
+    "width": 1600,
+    "height": 900
+  },
+  "articleSection": "{{Category or section}}",
+  "keywords": "{{Comma-separated topic keywords}}",
+  "wordCount": {{Number of words in the body}},
+  "articleBody": "{{Plain-text article body, used by AI answer engines to cite the article.}}",
+  "author": {
+    "@type": "Organization",
+    "@id": "{{Store homepage URL}}#organization",
+    "name": "{{Brand name}}",
+    "url": "{{Store homepage URL}}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{Store homepage URL}}#organization",
+    "name": "{{Brand name}}",
+    "url": "{{Store homepage URL}}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{Publisher logo URL}}"
+    }
+  },
+  "datePublished": "{{ISO 8601 with timezone, e.g. 2026-12-15T08:00:00-08:00}}",
+  "dateModified": "{{ISO 8601 with timezone}}"
+}
