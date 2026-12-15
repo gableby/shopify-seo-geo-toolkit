@@ -7,6 +7,7 @@
 - **SEO audit checklist** — titles, meta descriptions, image alt text, headings, internal links, structured data
 - **GEO / AI visibility checklist** — citability, brand authority, E-E-A-T, technical GEO, schema, platform presence
 - **Product GEO audit checklist** — product-layer four-layer audit, evidence states, finding classification, field rules, and repair contract
+- **Content citability checklist** — writing-layer quotability: verifiable facts, extractable structure, authoritative references, GEO-negative patterns to avoid
 - **JSON-LD templates** — Organization, Product, BreadcrumbList, FAQPage, BlogPosting snippets
 - **Internal linking notes** — navigation, breadcrumbs, related products, collection cross-links
 - **Schema field notes** — which fields to include or omit, truthful rating and policy markup
