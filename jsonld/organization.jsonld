@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Gableby",
+  "url": "https://gableby.com",
+  "logo": "https://gableby.com/cdn/shop/collections/gb-shop-cover-homedecor.jpg",
+  "description": "Home essentials and décor: furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns.",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "support@gableby.com",
+    "availableLanguage": "English"
+  },
+  "sameAs": [
+    "https://www.youtube.com/@gableby",
+    "https://www.pinterest.com/gableby/",
+    "https://www.instagram.com/gableby_shop/",
+    "https://www.quora.com/profile/Gableby",
+    "https://www.tumblr.com/gableby",
+    "https://medium.com/@gableby"
+  ]
+}
