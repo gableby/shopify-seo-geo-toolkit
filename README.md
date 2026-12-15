@@ -12,12 +12,13 @@
 - **JSON-LD templates** — Organization, Product, BreadcrumbList, FAQPage, BlogPosting, HowTo snippets
 - **Internal linking notes** — navigation, breadcrumbs, related products, collection cross-links
 - **Schema field notes** — which fields to include or omit, truthful rating and policy markup
+- **Audit report template** — reusable metadata block, finding record (evidence/impact/fix/confidence/falsifiability/leading indicator), and evidence boundaries
 
 ## Repository layout
 
 - `checklists/` — repeatable audit and review checklists
 - `jsonld/` — reusable structured data snippets with usage notes
-- `notes/` — internal linking, schema field rules, and entity consistency notes
+- `notes/` — internal linking, schema field rules, audit report template, and entity consistency notes
 
 ## How to use it
 
