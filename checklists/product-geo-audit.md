@@ -92,6 +92,8 @@ If no finding qualifies for a section, use a natural empty-state wording rather 
 
 Every finding completes the chain: **Problem → Exact change → Final value or confirmation task → Edit location**.
 
+For each finding also record: **Confidence** (Confirmed / Likely / Hypothesis), **Falsifiability** (what evidence would prove the judgment wrong), and **Leading Indicator** (what to monitor after the fix). For Critical/High findings, note the dependency that blocks the change.
+
 - **Directly editable content:** when evidence supports an edit, provide the complete final value in a fenced code block (title, product type, full tags string, SEO title, meta description, replacement description, complete FAQ entries, recommended metafield values, recommended alt text). Do not return fragments or abstract advice like "optimize the description."
 - **Facts requiring confirmation:** state exactly what to confirm, the source to consult (supplier, packaging, test report, tech sheet), why it matters, and which fields to update after confirmation. Do not choose an unverified fact for the merchant.
 - **Backend configuration:** state where to check, the normal target state, what to do if abnormal, and how to verify the change.
@@ -129,6 +131,8 @@ First run a basic check across all four layers. Do not automatically exhaust eve
 
 ## 8. Delivery contract
 
+Record audit metadata up front: URL, page type, platform, market, language, audit date, and the sources inspected (rendered HTML, source, crawl, screenshot, schema, performance). List every material unknown rather than assuming it is normal.
+
 Report in this order:
 
 1. **Audit conclusion:** 1–2 sentences on the main problem and whether a key visibility/recommendation-accuracy risk exists. State **AI Visibility: Strong / Medium / Weak** plus one sentence naming the main limiting factor.
@@ -139,3 +143,5 @@ Report in this order:
 6. **Backend Checks.**
 
 Do not show the full six-class query derivation, a query-coverage table, detailed Feature→Meaning→Intent analysis, long platform-mechanism explanations, or tool-operation narration. Explain each issue completely once.
+
+Do not report readiness as measured AI visibility. Actual AI-answer evidence must record query, model, market, language, and run date. Do not forecast traffic, ranking, citation, conversion, or sales; when a metric was not measured, mark it "not measured" and name the check needed.
