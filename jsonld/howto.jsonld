@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "{{How-to task, e.g. How to layer bedding}}",
+  "description": "{{Plain description of the step-by-step task}}",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "{{Step 1 name}}",
+      "text": "{{Step 1 action, factual and matching the visible page}}"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "{{Step 2 name}}",
+      "text": "{{Step 2 action, factual and matching the visible page}}"
+    }
+  ]
+}
