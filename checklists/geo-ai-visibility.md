@@ -29,6 +29,7 @@ Scoring note: the categories below are a heuristic rubric, not a guarantee of re
 - [ ] Claims are backed by real product facts and published policies; no unverified health, safety, or performance promises.
 - [ ] Policy pages (privacy, terms, returns, shipping) are present, reachable, and consistent with the storefront.
 - [ ] Content is original, current, and kept fresh; outdated or conflicting descriptions are corrected.
+- [ ] Guide and article pages show a readable publication date and last-updated date; facts, prices, or screenshots that changed are refreshed rather than left stale.
 - [ ] Where expertise is claimed, sources or credentials support it; reviews reflect genuine post-sale feedback only.
 
 ## 4. Technical GEO
@@ -39,8 +40,9 @@ Scoring note: the categories below are a heuristic rubric, not a guarantee of re
 - [ ] Pages render server-side or in a way crawlers can read; key content is not JavaScript-only.
 - [ ] Mobile layout is readable; text, buttons, and images scale correctly.
 - [ ] Page load is reasonable; oversized media and render-blocking assets are reviewed.
+- [ ] Key pages carry relevant images (and video where applicable) with descriptive alt text; structured data references the real media rather than a placeholder.
 - [ ] Language, currency, and locale match the intended audience (en, USD, America/Los_Angeles).
-- [ ] Search/reference crawlers are allowed; training-crawler policy is set deliberately, not by default.
+- [ ] Search/reference crawlers (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`) are checked separately from training-only crawlers (`GPTBot`, `ClaudeBot`, `CCBot`, `Google-Extended`, `Applebot-Extended`); do not use one bot's robots status to claim the other. Training-crawler policy is set deliberately, not by default.
 
 ## 5. Schema & Structured Data
 
