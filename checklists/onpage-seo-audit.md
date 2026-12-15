@@ -31,9 +31,9 @@ A repeatable checklist for Shopify store pages: home, collection, product, and a
 
 - [ ] Structured data (JSON-LD) matches the real page facts and validates without errors.
 - [ ] XML sitemap (`/sitemap.xml`) is reachable and is not disallowed by robots.txt; a custom robots does not drop the `Sitemap` directive.
-- [ ] Mobile layout is readable; buttons, text, and images scale correctly.
-- [ ] Page loads reasonably; oversized media or render-blocking assets are reviewed.
-- [ ] Language and currency/locale match the intended storefront audience.
+- [ ] Core Web Vitals are in a reasonable range: LCP, INP, and CLS are measured rather than assumed; render-blocking scripts are deferred or async; below-the-fold images use lazy loading with explicit width/height to prevent CLS; a skip-to-content link exists for keyboard and screen-reader users.
+- [ ] Mobile layout is readable; buttons, text, and images scale correctly and the viewport is set properly.
+- [ ] Language and currency/locale match the intended storefront audience. hreflang alternates are added only for multi-region or multi-language stores; this single-market store does not require them.
 
 ## 5. Consistency check
 
