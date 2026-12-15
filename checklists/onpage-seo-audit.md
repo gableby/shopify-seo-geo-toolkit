@@ -8,7 +8,7 @@ A repeatable checklist for Shopify store pages: home, collection, product, and a
 - [ ] Meta description summarizes the page clearly; under roughly 155 characters where possible.
 - [ ] URL slug is short, readable, and uses relevant words rather than random IDs.
 - [ ] One clear H1 per page; headings (H2/H3) follow a logical order.
-- [ ] Canonical tag points to the intended preferred URL.
+- [ ] Canonical tag points to the intended preferred URL; variant (`?variant=`), filter, and paginated URLs canonical back to the parent collection/product so they do not compete as duplicates.
 
 ## 2. Product and collection pages
 
@@ -17,6 +17,7 @@ A repeatable checklist for Shopify store pages: home, collection, product, and a
 - [ ] Image alt text describes the product naturally, matching the on-page content.
 - [ ] Collection description explains the category and how shoppers should browse it.
 - [ ] Related products and collection cross-links point to genuinely relevant pages.
+- [ ] Social meta tags are present on product and collection pages: Open Graph (`og:title`, `og:description`, `og:image`, `og:url`, `og:type`) and Twitter Card (`twitter:card`, `twitter:title`, `twitter:description`, `twitter:image`).
 
 ## 3. Content and structure
 
@@ -29,6 +30,7 @@ A repeatable checklist for Shopify store pages: home, collection, product, and a
 ## 4. Technical signals
 
 - [ ] Structured data (JSON-LD) matches the real page facts and validates without errors.
+- [ ] XML sitemap (`/sitemap.xml`) is reachable and is not disallowed by robots.txt; a custom robots does not drop the `Sitemap` directive.
 - [ ] Mobile layout is readable; buttons, text, and images scale correctly.
 - [ ] Page loads reasonably; oversized media or render-blocking assets are reviewed.
 - [ ] Language and currency/locale match the intended storefront audience.
