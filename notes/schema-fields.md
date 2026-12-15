@@ -32,6 +32,13 @@ Usage notes for the JSON-LD templates in `jsonld/`. Keep markup truthful: omit a
 - Answers are factual and consistent with product facts and policies.
 - Do not add FAQ markup for questions that do not appear on the page.
 
+## HowTo
+
+- Use HowTo only when the visible page is an ordered, step-by-step procedure (e.g. assembling a piece, layering bedding, organizing a closet). Buying guides, comparison dimensions, and "mistakes to avoid" are not HowTo procedures and should stay BlogPosting + FAQPage.
+- Each `HowToStep` matches a real visible step: a clear action, a name, and text present on the page; do not invent steps to fill the schema.
+- Omit `totalTime` and `tool` when the task does not actually take a measurable time or need a named tool; do not estimate durations.
+- Steps follow a real order (`position` 1, 2, …); URLs in a step resolve to the page anchor, not a dead link.
+
 ## BlogPosting / Article
 
 - Use `BlogPosting` for evergreen guides, buying checklists, and how-tos; use `NewsArticle` only for time-sensitive news.
