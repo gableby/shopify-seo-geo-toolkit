@@ -1,21 +1,56 @@
 {
   "@context": "https://schema.org",
   "@type": "Product",
+  "@id": "{{Product page URL}}#product",
   "name": "{{Product title}}",
-  "image": ["{{Product image URL}}"],
+  "image": [
+    "{{Product image URL 1}}",
+    "{{Product image URL 2}}"
+  ],
   "description": "{{Short factual product description}}",
   "sku": "{{Product SKU}}",
+  "gtin13": "{{GTIN-13 if the product has one; omit the field entirely if none}}",
+  "mpn": "{{MPN if the product has one; omit the field entirely if none}}",
   "brand": {
     "@type": "Brand",
     "name": "Gableby"
   },
   "category": "{{Product category, e.g. Kitchen & Dining}}",
+  "color": "{{Color if relevant; omit otherwise}}",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "{{Average rating, only from real verified reviews}}",
+    "reviewCount": "{{Number of real reviews}}",
+    "bestRating": "5"
+  },
   "offers": {
     "@type": "Offer",
+    "@id": "{{Product page URL}}#offer",
     "url": "{{Product page URL}}",
     "price": "{{Price, e.g. 24.99}}",
     "priceCurrency": "USD",
     "availability": "https://schema.org/InStock",
-    "itemCondition": "https://schema.org/NewCondition"
+    "itemCondition": "https://schema.org/NewCondition",
+    "priceValidUntil": "{{YYYY-MM-DD if the price is time-limited; omit otherwise}}",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "USD"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+        "transitTime": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 5, "unitCode": "DAY" }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnPolicy": "30-day free returns; see the store return policy page."
+    }
   }
 }
