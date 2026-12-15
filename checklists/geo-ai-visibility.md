@@ -38,11 +38,13 @@ Scoring note: the categories below are a heuristic rubric, not a guarantee of re
 - [ ] Transactional/account/cart/checkout and filter/sort crawl traps are disallowed.
 - [ ] Agent-facing entry files exist and are readable (`/llms.txt`, `/agents.md`).
 - [ ] Pages render server-side or in a way crawlers can read; key content is not JavaScript-only.
+- [ ] Security response headers are present and reasonable (e.g., content-type, frame/click-framing, basic transport); no broken or overly restrictive header blocks public crawlers.
 - [ ] Mobile layout is readable; text, buttons, and images scale correctly.
 - [ ] Page load is reasonable; oversized media and render-blocking assets are reviewed.
 - [ ] Key pages carry relevant images (and video where applicable) with descriptive alt text; structured data references the real media rather than a placeholder.
 - [ ] Language, currency, and locale match the intended audience (en, USD, America/Los_Angeles).
 - [ ] Search/reference crawlers (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`) are checked separately from training-only crawlers (`GPTBot`, `ClaudeBot`, `CCBot`, `Google-Extended`, `Applebot-Extended`); do not use one bot's robots status to claim the other. Training-crawler policy is set deliberately, not by default.
+- [ ] XML sitemap is reachable and not disallowed; canonical tags resolve to the preferred URL; variant, filter, and paginated duplicates are handled; key pages carry no accidental noindex or duplicated long-form content.
 
 ## 5. Schema & Structured Data
 
