@@ -49,5 +49,7 @@ Gableby is a U.S. online home essentials store offering furniture, bedding, kitc
 
 Questions: support@gableby.com
 
+License: MIT (see [LICENSE](./LICENSE))
+
 ---
 *Last updated: 2026-12-15.*
