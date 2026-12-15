@@ -20,6 +20,18 @@
 - `jsonld/` — reusable structured data snippets with usage notes
 - `notes/` — internal linking, schema field rules, audit report template, and entity consistency notes
 
+## Page-to-asset map
+
+Pick the checklist and JSON-LD snippet that match the page type. Every marked FAQ or fact must be visible on the page; do not add structured data without page support.
+
+| Page type | Checklists | JSON-LD templates | Notes |
+| --- | --- | --- | --- |
+| Home / brand page | [onpage-seo-audit](checklists/onpage-seo-audit.md), [geo-entity-consistency](checklists/geo-entity-consistency.md), [geo-ai-visibility](checklists/geo-ai-visibility.md) | [organization.jsonld](jsonld/organization.jsonld), [faqpage.jsonld](jsonld/faqpage.jsonld) | Organization entity facts plus a FAQ block that appears on the page |
+| Collection / category page | [onpage-seo-audit](checklists/onpage-seo-audit.md), [product-geo-audit](checklists/product-geo-audit.md) | [breadcrumblist.jsonld](jsonld/breadcrumblist.jsonld) | BreadcrumbList + ItemList; CollectionPage marks name, url, description, numberOfItems |
+| Product page | [product-geo-audit](checklists/product-geo-audit.md), [onpage-seo-audit](checklists/onpage-seo-audit.md) | [product.jsonld](jsonld/product.jsonld), [breadcrumblist.jsonld](jsonld/breadcrumblist.jsonld), [faqpage.jsonld](jsonld/faqpage.jsonld) | ProductGroup/hasVariant, Offer condition and availability, visible FAQ; omit review signals unless real reviews exist |
+| Article / buying guide | [content-citability](checklists/content-citability.md), [geo-ai-visibility](checklists/geo-ai-visibility.md) | [blogposting.jsonld](jsonld/blogposting.jsonld), [faqpage.jsonld](jsonld/faqpage.jsonld) | Author and publisher Organization aligned to the store; the article image is not the brand logo |
+| How-to / procedural page | [content-citability](checklists/content-citability.md) | [howto.jsonld](jsonld/howto.jsonld) | Only when the body is ordered steps with visible actions; omit totalTime and tool when unknown |
+
 ## How to use it
 
 1. Pick the checklist that matches the page type (home, collection, product, article).
