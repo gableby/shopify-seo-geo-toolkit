@@ -20,6 +20,14 @@ Usage notes for the JSON-LD templates in `jsonld/`. Keep markup truthful: omit a
 - `image` should be a real product image; use an array when multiple images exist.
 - `priceValidUntil` is present only for a time-limited price; otherwise omit it.
 
+### Multi-variant group (ProductGroup / hasVariant)
+
+- When a product has multiple variants, use `ProductGroup` with `productGroupID`, `variesBy`, and `hasVariant`; each variant is a `Product` carrying its own `Offer`.
+- `variesBy` references the option name; where possible use the schema.org property URI (e.g., `https://schema.org/color`, `/size`, `/material`) instead of a free-text label.
+- Variant `offers.url` may use the `?variant=` deep link to that specific option; the main group offer carries the base product URL.
+- Every offer, main and variant, carries `itemCondition` (e.g., `https://schema.org/NewCondition`); condition must match the real goods.
+- Do not add a variant-level `aggregateRating` unless the rating genuinely applies to that variant; group ratings belong on the group where supported.
+
 ## BreadcrumbList
 
 - Each `ListItem` matches the real catalog trail (Home › Collection › Product or page).
