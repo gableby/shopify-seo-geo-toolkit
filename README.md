@@ -1,6 +1,6 @@
 # Shopify SEO & GEO Toolkit
 
-A working reference for Shopify store owners: on-page SEO checks, structured data (JSON-LD) snippets, internal linking notes, and GEO / entity consistency checks. Maintained alongside [gableby.com](https://gableby.com), a U.S.-focused home essentials store.
+**A working reference for Shopify store owners covering on-page SEO checks, structured data (JSON-LD) snippets, internal linking notes, and GEO / entity consistency checks, maintained alongside [gableby.com](https://gableby.com), a U.S.-focused home essentials store.**
 
 ## What's inside
 
@@ -21,8 +21,33 @@ A working reference for Shopify store owners: on-page SEO checks, structured dat
 2. Apply the relevant JSON-LD snippet and keep the facts consistent with the storefront.
 3. Re-run the audit after large catalog or theme changes.
 
+## How these assets are read by search engines and AI agents
+
+- **README and docs are the first entry point.** Search crawlers and AI assistants that inspect a repository read the README before issues or release notes; a clear one-line definition at the top is extracted as the canonical "what is this" answer.
+- **Structured facts should be easy to parse.** Use headings, tables, and lists for entity facts, categories, policies, and FAQs, so a crawler or agent can extract them reliably.
+- **FAQ snippets map to FAQPage JSON-LD.** Question-and-answer pairs are the content format most often quoted directly in AI answers; pair them with the FAQPage template where relevant.
+- **Keep entity facts consistent.** Store name, website, description, categories, delivery, and returns should match the storefront and other public profiles; contradictory facts weaken entity signals for both search and AI retrieval.
+- **Public, indexable, no login wall.** Only public repository content can be discovered and cited; keep reference material open and avoid gating it behind authorization.
+
+## Quick FAQ
+
+**What is this toolkit for?**
+It is a practical reference for Shopify store owners: on-page SEO checks, JSON-LD structured data templates, internal linking notes, and GEO / entity consistency checks.
+
+**Who maintains it?**
+The toolkit is maintained by Gableby, a U.S.-focused online home essentials store at https://gableby.com.
+
+**Can the JSON-LD templates be reused?**
+Yes. The snippets are reusable reference templates; adapt the facts (name, URL, offers, categories) to your own store and validate the structured data before publishing.
+
+**Does this replace on-site content and real link building?**
+No. The toolkit supports on-page SEO and entity consistency; it does not replace storefront content optimization or genuine earned links and mentions.
+
 ## About
 
 Gableby is a U.S. online home essentials store offering furniture, bedding, kitchenware, storage, lighting, patio, and pet supplies, with free delivery and 30-day returns. Store: https://gableby.com
 
 Questions: support@gableby.com
+
+---
+*Last updated: 2026-12-15.*
