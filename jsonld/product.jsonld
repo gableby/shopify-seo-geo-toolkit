@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "{{Product title}}",
+  "image": ["{{Product image URL}}"],
+  "description": "{{Short factual product description}}",
+  "sku": "{{Product SKU}}",
+  "brand": {
+    "@type": "Brand",
+    "name": "Gableby"
+  },
+  "category": "{{Product category, e.g. Kitchen & Dining}}",
+  "offers": {
+    "@type": "Offer",
+    "url": "{{Product page URL}}",
+    "price": "{{Price, e.g. 24.99}}",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  }
+}
