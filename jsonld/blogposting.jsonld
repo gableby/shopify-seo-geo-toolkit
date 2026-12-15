@@ -14,7 +14,7 @@
   },
   "articleSection": "{{Category or section}}",
   "keywords": "{{Comma-separated topic keywords}}",
-  "wordCount": {{Number of words in the body}},
+  "wordCount": "{{Word count as an integer, e.g. 650}}",
   "articleBody": "{{Plain-text article body, used by AI answer engines to cite the article.}}",
   "author": {
     "@type": "Organization",
