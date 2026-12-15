@@ -5,15 +5,16 @@
 ## What's inside
 
 - **SEO audit checklist** — titles, meta descriptions, image alt text, headings, internal links, structured data
+- **GEO / AI visibility checklist** — citability, brand authority, E-E-A-T, technical GEO, schema, platform presence
 - **JSON-LD templates** — Organization, Product, BreadcrumbList, FAQPage snippets
 - **Internal linking notes** — navigation, breadcrumbs, related products, collection cross-links
-- **GEO / entity consistency** — name, contact, and description facts kept consistent across the store and public profiles
+- **Schema field notes** — which fields to include or omit, truthful rating and policy markup
 
 ## Repository layout
 
 - `checklists/` — repeatable audit and review checklists
 - `jsonld/` — reusable structured data snippets with usage notes
-- `notes/` — internal linking, on-page, and entity consistency notes
+- `notes/` — internal linking, schema field rules, and entity consistency notes
 
 ## How to use it
 
