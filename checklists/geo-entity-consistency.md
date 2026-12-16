@@ -23,6 +23,7 @@ Checklist for keeping the brand entity consistent across the store, structured d
 - [ ] JSON-LD facts match the real store; no placeholder or unverified values left live.
 - [ ] Brand name, URL, and description in markup match the public profiles.
 - [ ] Product, collection, and article pages reference the same entity consistently.
+- [ ] Completed public brand profiles are listed in the Organization `sameAs` array to link entity signals; omit unfinished, private, or login-walled profiles.
 - [ ] Any external mention uses the same brand spelling and URL format.
 
 ## 4. Trust and accuracy
